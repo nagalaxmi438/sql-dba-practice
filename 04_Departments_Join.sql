@@ -21,3 +21,17 @@ SELECT e.Name, d.DeptName, e.City AS EmployeeCity
 FROM dbo.Employees AS e
 INNER JOIN dbo.Departments AS d
     ON e.DeptID = d.DeptID;
+
+    create table Departments
+(
+DeptID int primary key,
+DeptName nvarchar(50),
+City nvarchar(50)
+)
+
+insert into departments values
+(1, 'Teaching', 'Hyd'),
+(2, 'NonTeaching', 'Nlg'),
+(3, 'Officers', 'warangal')
+
+select * from Departments
